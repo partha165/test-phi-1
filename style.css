@@ -1,0 +1,48 @@
+.logo{
+    width: 100px;
+   
+}
+
+
+.banner-left{
+    margin-left: 10%;
+}
+.navbar-toggler{
+    border-color: rgb(0, 94, 255) !important;
+}
+.navbar-nav :hover { 
+    color: red!important;
+}
+
+.education{
+    margin-top: 15%;
+    
+}
+
+.carousel-control-prev{
+    left: 15%;
+}
+.carousel-control-next{
+    right: 15%;
+}
+
+
+.message{
+    height: 100px; 
+}
+.submit{
+    
+    width: 100%;
+    border: none;
+}
+.contact-us{
+  text-align: center;
+  box-shadow: 4px 4px 11px gray;
+  max-width: 400px;
+  padding: 30px;
+  margin-bottom: 0;
+  
+}
+.input-box {
+  padding: 10px;
+}
